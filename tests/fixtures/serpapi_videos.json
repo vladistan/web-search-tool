@@ -1,0 +1,43 @@
+{
+  "search_parameters": {
+    "engine": "google_videos",
+    "q": "rust programming tutorial"
+  },
+  "video_results": [
+    {
+      "displayed_link": "www.youtube.com \u203a watch",
+      "duration": "3:30:58",
+      "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0",
+      "thumbnail": "https://serpapi.com/searches/6a222a340558c0deb378116c/images/PDZzZQadWP1MQmKymVmKvsytsH9Pde8FvxTpKSTnN4g.jpeg",
+      "title": "Learn the Rust programming language - Course for beginners"
+    },
+    {
+      "displayed_link": "www.youtube.com \u203a watch",
+      "duration": "4:01:40",
+      "link": "https://www.youtube.com/watch?v=qP7LzZqGh30",
+      "thumbnail": "https://serpapi.com/searches/6a222a340558c0deb378116c/images/PcN7pRdt5V4m2b2Lc5FUoLKNpnRL65XZQRlZuMIkbaY.jpeg",
+      "title": "Rust Tutorial for Beginners - Full Course (With Notes and ..."
+    },
+    {
+      "displayed_link": "www.youtube.com \u203a watch",
+      "duration": "15:09",
+      "link": "https://www.youtube.com/watch?v=T_KrYLW4jw8",
+      "thumbnail": "https://serpapi.com/searches/6a222a340558c0deb378116c/images/8jtw80sPFBgITa88YSvyRqOreIy6pmssQj5YjSD7M18.jpeg",
+      "title": "Rust Tutorial #1 - Introduction To Rust Programming"
+    },
+    {
+      "displayed_link": "www.youtube.com \u203a watch",
+      "duration": "56:53",
+      "link": "https://www.youtube.com/watch?v=s3olEWdyKg8",
+      "thumbnail": "https://serpapi.com/searches/6a222a340558c0deb378116c/images/SjmsRD0MCN-L6Wkx-1nRemNQrmezvSwOXhaQ7UBOo6Q.jpeg",
+      "title": "Build a Game with Rust! Learn the Rust Programming ..."
+    },
+    {
+      "displayed_link": "www.youtube.com \u203a watch",
+      "duration": "2:35:11",
+      "link": "https://www.youtube.com/watch?v=ygL_xcavzQ4",
+      "thumbnail": "https://serpapi.com/searches/6a222a340558c0deb378116c/images/xuz8FLIZ1tJFHqQoWHo3u4ht631eJ5zAtMTL8Z54tUM.jpeg",
+      "title": "Rust Tutorial Full Course"
+    }
+  ]
+}

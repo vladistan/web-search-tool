@@ -1,0 +1,33 @@
+# web-search-tool configuration
+# Copy to ~/.config/web-search-tool/config.toml and edit as needed.
+#
+# Precedence: CLI flags > SEARCH_TOOL_* / *_API_KEY env vars > this file > defaults.
+# Override one value via env var: SEARCH_TOOL_DEFAULT_PROVIDER=tavily
+# Point to another file: WEB_SEARCH_TOOL_CONFIG=/path or --config /path
+#
+# Keep this file private (chmod 600) — it holds API keys.
+
+[keys]
+# Provider API keys. Set a key to "SKIP" to opt that provider out of launch
+# validation; requesting a vertical only that provider serves (e.g. scholar /
+# jobs when serpapi is SKIP) then fails with a specific SKIP-conflict error.
+firecrawl_api_key = "SKIP" # generic search, scrape converter
+serpapi_api_key = "your-serpapi-key-here" # all seven SerpAPI verticals
+tavily_api_key = "your-tavily-key-here" # generic search, one converter, research
+
+[monitoring]
+# Optional Sentry error tracking + performance tracing. Leave the DSN unset (or
+# omit this table) to keep monitoring off — the SDK is never loaded. The bare
+# SENTRY_DSN env var also works and overrides this. Examples to uncomment:
+# sentry_dsn = "https://<key>@<org>.ingest.sentry.io/<project>"
+# sentry_environment = "prod"  # also SENTRY_ENVIRONMENT (default "local")
+# Verify the whole path end to end with:  web-search-tool test sentry
+sentry_traces_sample_rate = 1.0 # 0.0-1.0; default 1.0; env SENTRY_TRACES_SAMPLE_RATE
+
+[search]
+# Provider for generic `search` and `resolve` (tavily | firecrawl | serpapi).
+default_provider = "serpapi"
+# Default output format (table | json). Omit to auto-detect: table on a TTY, json piped.
+# default_format = "json"
+# Per-request timeout in seconds.
+timeout = 20

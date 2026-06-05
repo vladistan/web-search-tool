@@ -1,0 +1,265 @@
+{
+  "organic_results": [
+    {
+      "about_page_link": "https://www.google.com/search?q=About+https://github.com/tiangolo/typer-cli&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgithub.com%2Ftiangolo%2Ftyper-cli",
+      "about_this_result": {
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ],
+        "source": {
+          "description": "Run Typer scripts with completion, without having to create a package, using Typer CLI. - tiangolo/typer-cli.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+          "source_info_link": "https://github.com/tiangolo/typer-cli"
+        }
+      },
+      "date": "Apr 6, 2024",
+      "displayed_link": "https://github.com \u203a tiangolo \u203a typer-cli",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "link": "https://github.com/tiangolo/typer-cli",
+      "position": 1,
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://github.com/tiangolo/typer-cli&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4QFnoECCIQAQ",
+      "snippet": "Run Typer scripts with completion, without having to create a package, using Typer CLI. - tiangolo/typer-cli.",
+      "snippet_highlighted_words": [
+        "Run Typer scripts with completion"
+      ],
+      "source": "GitHub",
+      "title": "tiangolo/typer-cli"
+    },
+    {
+      "about_page_link": "https://www.google.com/search?q=About+https://pypi.org/project/typer-cli/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpypi.org%2Fproject%2Ftyper-cli%2F",
+      "about_this_result": {
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ],
+        "source": {
+          "description": "Typer is a library for building CLI applications that users will love using and developers will love creating. Based on Python type hints.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAeCAYAAABNChwpAAACaElEQVR4Ae2XNXDcQBSGL8xdGMvUTl-7TF-mdj8TZmYuw1gFqzAzR7Fgd0UrsPgY7TvlKYx7Y4XhzfyV4P8eCF4mTTx-_HgyQuIqStXrhqE9xhjv7u7u7sj8yLh9-_YIjKUuRZHPOo7tVCrFuFotvVMUBUVK9ZuEoG3Pnj2b-l1M4zgeCJnNBtPDhkFxqZRPzJhKwHzf9TVNvSSK4sKbN2-O6bcxZDALst2l6-rzfD7qYxgyVS4XYqgWVVX5JCQy5-HDh0NYfZ2BEFphGPqtIPAqKQyZKhZzTcsyJYDZy3FPO6G6AzJJcBy3Ude1C1C27PczZAvmpUqpfg-qcjyDkOgpMnEJwW4uF_b-aHPf76lrmuLbtu0ahuFmdF2h2ciLo9CNbUsvJCCKQqJCIffdTLPZsKmqSmiapl0sFqvx6wAYn74D-FAJjEG1SCbIhgvzMExpeh5DmSOQE4ZhvtVqxe-CDfCxAr-nCecEhEg9kEG13dTbtlHQNNV1HCfo6-v7yDAFwMdyXbOhKsSRCXaCwH33eLquDX3VHOhpWKvVPnZND8CWZdISRmIApl65XK6zrdIDMGUaWqFeZ3v__gD_Af4D_Af4D_AfgOdfrFcVfNdxzOrPAsjn81nLsi5gjOd99CcsCfwuWcbPPdfq-94AlUql5nneI0VRdoHXzLa7AMbiYU2VpTBwUgM0Go0mmEqaph3iOK4z1TbE83wXRtJZqqtOFLptAZK_oCAIDIiTgiAwdoH-74PjAGaxjNF526S5DwHgfy_pq2-a5iWEEGMb-k7x9OnTDkkUdws8r1NK7xFCViULayZFvAQ3agGD27BYhwAAAABJRU5ErkJggg.png",
+          "source_info_link": "https://pypi.org/project/typer-cli/"
+        }
+      },
+      "displayed_link": "https://pypi.org \u203a project \u203a typer-cli",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAeCAYAAABNChwpAAACaElEQVR4Ae2XNXDcQBSGL8xdGMvUTl-7TF-mdj8TZmYuw1gFqzAzR7Fgd0UrsPgY7TvlKYx7Y4XhzfyV4P8eCF4mTTx-_HgyQuIqStXrhqE9xhjv7u7u7sj8yLh9-_YIjKUuRZHPOo7tVCrFuFotvVMUBUVK9ZuEoG3Pnj2b-l1M4zgeCJnNBtPDhkFxqZRPzJhKwHzf9TVNvSSK4sKbN2-O6bcxZDALst2l6-rzfD7qYxgyVS4XYqgWVVX5JCQy5-HDh0NYfZ2BEFphGPqtIPAqKQyZKhZzTcsyJYDZy3FPO6G6AzJJcBy3Ude1C1C27PczZAvmpUqpfg-qcjyDkOgpMnEJwW4uF_b-aHPf76lrmuLbtu0ahuFmdF2h2ciLo9CNbUsvJCCKQqJCIffdTLPZsKmqSmiapl0sFqvx6wAYn74D-FAJjEG1SCbIhgvzMExpeh5DmSOQE4ZhvtVqxe-CDfCxAr-nCecEhEg9kEG13dTbtlHQNNV1HCfo6-v7yDAFwMdyXbOhKsSRCXaCwH33eLquDX3VHOhpWKvVPnZND8CWZdISRmIApl65XK6zrdIDMGUaWqFeZ3v__gD_Af4D_Af4D_AfgOdfrFcVfNdxzOrPAsjn81nLsi5gjOd99CcsCfwuWcbPPdfq-94AlUql5nneI0VRdoHXzLa7AMbiYU2VpTBwUgM0Go0mmEqaph3iOK4z1TbE83wXRtJZqqtOFLptAZK_oCAIDIiTgiAwdoH-74PjAGaxjNF526S5DwHgfy_pq2-a5iWEEGMb-k7x9OnTDkkUdws8r1NK7xFCViULayZFvAQ3agGD27BYhwAAAABJRU5ErkJggg.png",
+      "link": "https://pypi.org/project/typer-cli/",
+      "position": 2,
+      "read_more_link": "https://pypi.org/project/typer-cli/#:~:text=Typer%20is%20a%20library%20for,Based%20on%20Python%20type%20hints.",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://pypi.org/project/typer-cli/&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4QFnoECCEQAQ",
+      "snippet": "Typer is a library for building CLI applications that users will love using and developers will love creating. Based on Python type hints.",
+      "snippet_highlighted_words": [
+        "Typer is a library for building CLI applications"
+      ],
+      "source": "PyPI",
+      "title": "typer-cli \u00b7 PyPI"
+    },
+    {
+      "about_page_link": "https://www.google.com/search?q=About+https://www.geeksforgeeks.org/python/python-typer-module/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.geeksforgeeks.org%2Fpython%2Fpython-typer-module%2F",
+      "about_this_result": {
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ],
+        "source": {
+          "description": "Typer is a library for building powerful command-line interface applications in the easiest way. It is easier to read and the simplest way to create a command ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwujUUvjUYwi0QujUUvjUYvjUYujUUvjUUujUUvjUUvjUYujEUujUUvjUZimRHUAAAADnRSTlMADNYeufPka400e6VKXaau79UAAACrSURBVCiR3ZBZDgMhDEOHLITV9z9uQ6DqIs0BWn8gPQxxkuv6N6WU7mA0EbG6oS5o9fjcEaK5oGzItl0WlWaFoO76Q4dGWs7XOnidHZoGtAXMt9h4QzBC_7p9qkCg9jGE4EYWZqYtheINltnROeSZ3vKBQViTGfKI-kXBDjPSGnR1zQQqo5ooSoQ4zO4QbY_sSdnjFnrtDZ3P_prbkF0v-ayv7Z2Jrjv4GT0AJwcIG55_Qx4AAAAASUVORK5CYII.png",
+          "source_info_link": "https://www.geeksforgeeks.org/python/python-typer-module/"
+        }
+      },
+      "date": "Jul 23, 2025",
+      "displayed_link": "https://www.geeksforgeeks.org \u203a python \u203a python-type...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwujUUvjUYwi0QujUUvjUYvjUYujUUvjUUujUUvjUUvjUYujEUujUUvjUZimRHUAAAADnRSTlMADNYeufPka400e6VKXaau79UAAACrSURBVCiR3ZBZDgMhDEOHLITV9z9uQ6DqIs0BWn8gPQxxkuv6N6WU7mA0EbG6oS5o9fjcEaK5oGzItl0WlWaFoO76Q4dGWs7XOnidHZoGtAXMt9h4QzBC_7p9qkCg9jGE4EYWZqYtheINltnROeSZ3vKBQViTGfKI-kXBDjPSGnR1zQQqo5ooSoQ4zO4QbY_sSdnjFnrtDZ3P_prbkF0v-ayv7Z2Jrjv4GT0AJwcIG55_Qx4AAAAASUVORK5CYII.png",
+      "link": "https://www.geeksforgeeks.org/python/python-typer-module/",
+      "position": 3,
+      "read_more_link": "https://www.geeksforgeeks.org/python/python-typer-module/#:~:text=Typer%20is%20a%20library%20for,which%20is%20complicated%20to%20use.",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.geeksforgeeks.org/python/python-typer-module/&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4QFnoECCwQAQ",
+      "snippet": "Typer is a library for building powerful command-line interface applications in the easiest way. It is easier to read and the simplest way to create a command ...",
+      "snippet_highlighted_words": [
+        "Typer is a library for building powerful command-line interface applications"
+      ],
+      "source": "GeeksforGeeks",
+      "title": "Python Typer Module"
+    },
+    {
+      "about_page_link": "https://www.google.com/search?q=About+https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fopensciencelabs.org%2Fblog%2Ftyper-a-python-library-for-building-cli-applications%2F",
+      "about_this_result": {
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ],
+        "source": {
+          "description": "Typer is a powerful yet straightforward tool for building CLI applications in Python. By leveraging Python's type hints, it offers an intuitive ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABsAAAAcCAYAAACQ0cTtAAABNElEQVR4Ae3UIQjCQBSA4XWwc91gD6Z1GZjNwjooS2Z7GRajQ4zLdsTeTMI6XJLl8z14Tw4535vuNBl-1Av3-W7bkuTQVJPFNAnlromLkIUK3A-xWsFiVfwSs7_E3B9T-2OnCNgFsto6Yo2AXTpAGTSGDLTmdVpLab1kzAnYtsNEmffb0OcRynl9f14OHhg0fIGlCsab-lNaaPf0R42PzYXpWgU0UEGbj-goZxitZfSdMfEmKRQM273ASpreMXYTrhuDVsFCx1iGbv05TbcSsNGb2DaE4WZdp8tjYSttOr5-vTF8Dghz-F0Bs16Yf5TSG4Wjh_TYBzsRhlUKyFMa2rj1sJYfBQmrGdOvXximiWdQSu_G3E_APDBSoWN8rvoG5oQaaBgFw40UjNvEwDYdMa7-ZNI7W4ZEfvd0394AAAAASUVORK5CYII.png",
+          "source_info_link": "https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/"
+        }
+      },
+      "date": "Jan 11, 2024",
+      "displayed_link": "https://opensciencelabs.org \u203a blog \u203a typer-a-python-libr...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABsAAAAcCAYAAACQ0cTtAAABNElEQVR4Ae3UIQjCQBSA4XWwc91gD6Z1GZjNwjooS2Z7GRajQ4zLdsTeTMI6XJLl8z14Tw4535vuNBl-1Av3-W7bkuTQVJPFNAnlromLkIUK3A-xWsFiVfwSs7_E3B9T-2OnCNgFsto6Yo2AXTpAGTSGDLTmdVpLab1kzAnYtsNEmffb0OcRynl9f14OHhg0fIGlCsab-lNaaPf0R42PzYXpWgU0UEGbj-goZxitZfSdMfEmKRQM273ASpreMXYTrhuDVsFCx1iGbv05TbcSsNGb2DaE4WZdp8tjYSttOr5-vTF8Dghz-F0Bs16Yf5TSG4Wjh_TYBzsRhlUKyFMa2rj1sJYfBQmrGdOvXximiWdQSu_G3E_APDBSoWN8rvoG5oQaaBgFw40UjNvEwDYdMa7-ZNI7W4ZEfvd0394AAAAASUVORK5CYII.png",
+      "link": "https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/",
+      "position": 4,
+      "read_more_link": "https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/#:~:text=Typer%20is%20a%20powerful%20yet,complex%20command%20structures%20with%20subcommands.",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4QFnoECCMQAQ",
+      "snippet": "Typer is a powerful yet straightforward tool for building CLI applications in Python. By leveraging Python's type hints, it offers an intuitive ...",
+      "snippet_highlighted_words": [
+        "Typer is a powerful yet straightforward tool for building CLI applications in Python"
+      ],
+      "source": "Open Science Labs",
+      "title": "Typer: A Python Library for Building CLI Applications"
+    },
+    {
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/learnpython/comments/1j16v6j/cli_package_recommendations_click_or_typer/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Flearnpython%2Fcomments%2F1j16v6j%2Fcli_package_recommendations_click_or_typer%2F",
+      "about_this_result": {
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ],
+        "source": {
+          "description": "Anyone have recommendations on using Click or Typer for my first CLI tool? Click looks good and claims to solve some problems of argpase and typer.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAllBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RgD_RQD-____RQD_PAD_NQD-QgDP3-fb6e7n8PLx9vcKEhX0_f_L1tz-jXL718_-XCr4-vv0e1_olIP6pJDi3N3PqqbfNAn7cU__VgP-9vQyODv1bEb-49rdzc3_v66xu77IXlHlXDhqcHKsLABrLBlRGkQ3AAAADnRSTlMAwkSK1tA47GYdh31HPrF7ujQAAAF5SURBVCiRbZOHcoMwDIahyYUkbW3Z2GbvlT3e_-UqQSCkiY4D5A9bvwaWNdpqYTucO_ZiZf23NYLRnPUL2iyfiEvJl5sn-5khLuJacP41sq85gyNje5joZs7kLWCMhUiHk-fxKu9-YswnuOx1zvd5FZRKHYAc0jzlIAFudwCoU9RLGWHuJEIIABHnx7I85jE6eOHyylqg-DCKwnDPHrYPycd0tpbNIWcfLAduU8hPjDEKymXs07spi2GxKA09_FhyCwNrkzB2FruEFpMqPtO3GgEeC5lKmK4aGRGMRFNplqgM8Fgb1eZ-4l8a3hJseXNBN0e1NqUid9oYE7VDzDYyiTE7San0RSi0Nv6p6zyv606-0boYikC5QOoqpZXXm9JaqRT68vWFh8x1XRVcPe8aKHzN4FH4vmUiDdwgwP10D1JUM7RsaDbw7FDgHrc4ZLzv2GOMfof5gLhO0zoG6Bs2DtH3NHYgh1a-s5lNo7l-Q7OhfoWOvX3-Dn-Ini8glo-XBwAAAABJRU5ErkJggg.png",
+          "source_info_link": "https://www.reddit.com/r/learnpython/comments/1j16v6j/cli_package_recommendations_click_or_typer/"
+        }
+      },
+      "displayed_link": "10+ comments \u00b7 1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAllBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RgD_RQD-____RQD_PAD_NQD-QgDP3-fb6e7n8PLx9vcKEhX0_f_L1tz-jXL718_-XCr4-vv0e1_olIP6pJDi3N3PqqbfNAn7cU__VgP-9vQyODv1bEb-49rdzc3_v66xu77IXlHlXDhqcHKsLABrLBlRGkQ3AAAADnRSTlMAwkSK1tA47GYdh31HPrF7ujQAAAF5SURBVCiRbZOHcoMwDIahyYUkbW3Z2GbvlT3e_-UqQSCkiY4D5A9bvwaWNdpqYTucO_ZiZf23NYLRnPUL2iyfiEvJl5sn-5khLuJacP41sq85gyNje5joZs7kLWCMhUiHk-fxKu9-YswnuOx1zvd5FZRKHYAc0jzlIAFudwCoU9RLGWHuJEIIABHnx7I85jE6eOHyylqg-DCKwnDPHrYPycd0tpbNIWcfLAduU8hPjDEKymXs07spi2GxKA09_FhyCwNrkzB2FruEFpMqPtO3GgEeC5lKmK4aGRGMRFNplqgM8Fgb1eZ-4l8a3hJseXNBN0e1NqUid9oYE7VDzDYyiTE7San0RSi0Nv6p6zyv606-0boYikC5QOoqpZXXm9JaqRT68vWFh8x1XRVcPe8aKHzN4FH4vmUiDdwgwP10D1JUM7RsaDbw7FDgHrc4ZLzv2GOMfof5gLhO0zoG6Bs2DtH3NHYgh1a-s5lNo7l-Q7OhfoWOvX3-Dn-Ini8glo-XBwAAAABJRU5ErkJggg.png",
+      "link": "https://www.reddit.com/r/learnpython/comments/1j16v6j/cli_package_recommendations_click_or_typer/",
+      "position": 5,
+      "read_more_link": "https://www.reddit.com/r/learnpython/comments/1j16v6j/cli_package_recommendations_click_or_typer/#:~:text=Anyone%20have%20recommendations%20on%20using,problems%20of%20argpase%20and%20typer.",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/learnpython/comments/1j16v6j/cli_package_recommendations_click_or_typer/&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4QFnoECDEQAQ",
+      "snippet": "Anyone have recommendations on using Click or Typer for my first CLI tool? Click looks good and claims to solve some problems of argpase and typer.",
+      "snippet_highlighted_words": [
+        "Typer",
+        "CLI",
+        "typer"
+      ],
+      "source": "Reddit \u00b7 r/learnpython",
+      "title": "CLI package recommendations, Click or Typer : r/learnpython"
+    },
+    {
+      "about_page_link": "https://www.google.com/search?q=About+https://blog.stackademic.com/typer-the-easiest-way-to-build-command-line-tools-1f3effa569d1&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fblog.stackademic.com%2Ftyper-the-easiest-way-to-build-command-line-tools-1f3effa569d1",
+      "about_this_result": {
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ],
+        "source": {
+          "description": "Typer is a library built on top of Click, leveraging Python's type hints to simplify CLI creation. It automates common tasks like parsing arguments, generating ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png",
+          "source_info_link": "https://blog.stackademic.com/typer-the-easiest-way-to-build-command-line-tools-1f3effa569d1"
+        }
+      },
+      "date": "Jan 21, 2025",
+      "displayed_link": "https://blog.stackademic.com \u203a typer-the-easiest-way-to...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png",
+      "link": "https://blog.stackademic.com/typer-the-easiest-way-to-build-command-line-tools-1f3effa569d1",
+      "position": 6,
+      "read_more_link": "https://blog.stackademic.com/typer-the-easiest-way-to-build-command-line-tools-1f3effa569d1#:~:text=At%20its%20core%2C%20Typer%20is,your%20code%20clean%20and%20minimal.",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://blog.stackademic.com/typer-the-easiest-way-to-build-command-line-tools-1f3effa569d1&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4QFnoECCQQAQ",
+      "snippet": "Typer is a library built on top of Click, leveraging Python's type hints to simplify CLI creation. It automates common tasks like parsing arguments, generating ...",
+      "snippet_highlighted_words": [
+        "Typer is a library built on top of Click"
+      ],
+      "source": "Stackademic",
+      "title": "Typer: The Easiest Way to Build Command-Line Tools"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=python+typer+cli&sca_esv=88a6b616b8dc7187&ei=ASAiasq9GPiB9u8P9_iz8QM&start=10&sa=N&sstk=AU9db-D1CNyIP1TMjfpZFYV8M8NPYzrIr_JgylLZIy9DBnop_Ohi8Fik3wM3Qk0HYiBXNiy2Tk3Fbcq2ntv3JlSdIMwNT0D7u21tvw&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q8NMDegQIMxAS",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=python+typer+cli&sca_esv=88a6b616b8dc7187&ei=ASAiasq9GPiB9u8P9_iz8QM&start=10&sa=N&sstk=AU9db-D1CNyIP1TMjfpZFYV8M8NPYzrIr_JgylLZIy9DBnop_Ohi8Fik3wM3Qk0HYiBXNiy2Tk3Fbcq2ntv3JlSdIMwNT0D7u21tvw&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q8tMDegQIMxAE",
+      "3": "https://www.google.com/search?q=python+typer+cli&sca_esv=88a6b616b8dc7187&ei=ASAiasq9GPiB9u8P9_iz8QM&start=20&sa=N&sstk=AU9db-D1CNyIP1TMjfpZFYV8M8NPYzrIr_JgylLZIy9DBnop_Ohi8Fik3wM3Qk0HYiBXNiy2Tk3Fbcq2ntv3JlSdIMwNT0D7u21tvw&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q8tMDegQIMxAG",
+      "4": "https://www.google.com/search?q=python+typer+cli&sca_esv=88a6b616b8dc7187&ei=ASAiasq9GPiB9u8P9_iz8QM&start=30&sa=N&sstk=AU9db-D1CNyIP1TMjfpZFYV8M8NPYzrIr_JgylLZIy9DBnop_Ohi8Fik3wM3Qk0HYiBXNiy2Tk3Fbcq2ntv3JlSdIMwNT0D7u21tvw&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q8tMDegQIMxAI",
+      "5": "https://www.google.com/search?q=python+typer+cli&sca_esv=88a6b616b8dc7187&ei=ASAiasq9GPiB9u8P9_iz8QM&start=40&sa=N&sstk=AU9db-D1CNyIP1TMjfpZFYV8M8NPYzrIr_JgylLZIy9DBnop_Ohi8Fik3wM3Qk0HYiBXNiy2Tk3Fbcq2ntv3JlSdIMwNT0D7u21tvw&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q8tMDegQIMxAK",
+      "6": "https://www.google.com/search?q=python+typer+cli&sca_esv=88a6b616b8dc7187&ei=ASAiasq9GPiB9u8P9_iz8QM&start=50&sa=N&sstk=AU9db-D1CNyIP1TMjfpZFYV8M8NPYzrIr_JgylLZIy9DBnop_Ohi8Fik3wM3Qk0HYiBXNiy2Tk3Fbcq2ntv3JlSdIMwNT0D7u21tvw&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q8tMDegQIMxAM",
+      "7": "https://www.google.com/search?q=python+typer+cli&sca_esv=88a6b616b8dc7187&ei=ASAiasq9GPiB9u8P9_iz8QM&start=60&sa=N&sstk=AU9db-D1CNyIP1TMjfpZFYV8M8NPYzrIr_JgylLZIy9DBnop_Ohi8Fik3wM3Qk0HYiBXNiy2Tk3Fbcq2ntv3JlSdIMwNT0D7u21tvw&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q8tMDegQIMxAO",
+      "8": "https://www.google.com/search?q=python+typer+cli&sca_esv=88a6b616b8dc7187&ei=ASAiasq9GPiB9u8P9_iz8QM&start=70&sa=N&sstk=AU9db-D1CNyIP1TMjfpZFYV8M8NPYzrIr_JgylLZIy9DBnop_Ohi8Fik3wM3Qk0HYiBXNiy2Tk3Fbcq2ntv3JlSdIMwNT0D7u21tvw&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q8tMDegQIMxAQ"
+    }
+  },
+  "related_searches": [
+    {
+      "block_position": 1,
+      "link": "https://www.google.com/search?sca_esv=88a6b616b8dc7187&q=Python+typer+cli+example&sa=X&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q1QJ6BAg6EAE",
+      "query": "Python typer cli example",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Python+typer+cli+example"
+    },
+    {
+      "block_position": 1,
+      "link": "https://www.google.com/search?sca_esv=88a6b616b8dc7187&q=Python+typer+cli+github&sa=X&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q1QJ6BAg8EAE",
+      "query": "Python typer cli github",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Python+typer+cli+github"
+    },
+    {
+      "block_position": 1,
+      "link": "https://www.google.com/search?sca_esv=88a6b616b8dc7187&q=Python+typer+cli+tutorial&sa=X&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q1QJ6BAg4EAE",
+      "query": "Python typer cli tutorial",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Python+typer+cli+tutorial"
+    },
+    {
+      "block_position": 1,
+      "link": "https://www.google.com/search?sca_esv=88a6b616b8dc7187&q=Python+typer+cli+ubuntu&sa=X&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q1QJ6BAg3EAE",
+      "query": "Python typer cli ubuntu",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Python+typer+cli+ubuntu"
+    },
+    {
+      "block_position": 1,
+      "link": "https://www.google.com/search?sca_esv=88a6b616b8dc7187&q=Python+typer+example&sa=X&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q1QJ6BAg1EAE",
+      "query": "Python typer example",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Python+typer+example"
+    },
+    {
+      "block_position": 1,
+      "link": "https://www.google.com/search?sca_esv=88a6b616b8dc7187&q=Python+CLI+Typer+vs+click&sa=X&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q1QJ6BAg2EAE",
+      "query": "Python CLI Typer vs click",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Python+CLI+Typer+vs+click"
+    },
+    {
+      "block_position": 1,
+      "link": "https://www.google.com/search?sca_esv=88a6b616b8dc7187&q=Python+Typer+tutorial&sa=X&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q1QJ6BAg7EAE",
+      "query": "Python Typer tutorial",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Python+Typer+tutorial"
+    },
+    {
+      "block_position": 1,
+      "link": "https://www.google.com/search?sca_esv=88a6b616b8dc7187&q=Typer+github&sa=X&ved=2ahUKEwiKwvWm8-6UAxX4gP0HHXf8LD4Q1QJ6BAg5EAE",
+      "query": "Typer github",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Typer+github"
+    }
+  ],
+  "search_information": {
+    "organic_results_state": "Results for exact spelling",
+    "query_displayed": "python typer cli",
+    "time_taken_displayed": 0.19,
+    "total_results": 145
+  },
+  "search_metadata": {
+    "created_at": "2026-06-05 01:01:52 UTC",
+    "google_url": "https://www.google.com/search?q=python+typer+cli&oq=python+typer+cli&sourceid=chrome&ie=UTF-8",
+    "processed_at": "2026-06-05 01:01:52 UTC",
+    "status": "Success",
+    "total_time_taken": 1.77
+  },
+  "search_parameters": {
+    "device": "desktop",
+    "engine": "google",
+    "google_domain": "google.com",
+    "q": "python typer cli"
+  }
+}

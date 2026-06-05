@@ -1,0 +1,38 @@
+{
+  "image_results": [
+    {
+      "link": "https://en.wikipedia.org/wiki/Danny_DeVito",
+      "source": "Wikipedia",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgyHBVnm2i4Wil616CfkI6xBJ9TZ2sW4SqRaqeuvUogKpHfWGRlRb6&usqp=CAE&s",
+      "title": "Danny DeVito"
+    },
+    {
+      "link": "https://www.imdb.com/name/nm0000362/",
+      "source": "IMDb",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuzwdNevfsK1KLTYHi1jLf_96bp7N6uOiQwE5_ULoRNzLKoWWK4GzY&usqp=CAE&s",
+      "title": "Danny DeVito"
+    },
+    {
+      "link": "https://www.facebook.com/nj1015/posts/danny-devito-is-a-prominent-fixture-in-new-jersey/829808119446863/",
+      "source": "Facebook \u00b7 New Jersey 101.5",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn3Ysuv7CkXNsaT95fT5qN0Tx5Inu9CH32nNFax4uWTWxbMEKMqef5&usqp=CAE&s",
+      "title": "Danny DeVito is a prominent fixture in New Jersey."
+    },
+    {
+      "link": "https://www.reddit.com/r/TheLastAirbender/comments/3umza6/no_spoilers_fan_content_i_always_considered_danny/",
+      "source": "Reddit \u00b7 r/TheLastAirbender",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdKIHsx79vV1vsdIqFbI1OyWXLPQBkgRj54gJxS1aDZuPAe7jg5jrE&usqp=CAE&s",
+      "title": "[No Spoilers] [Fan Content] I always considered Danny ..."
+    },
+    {
+      "link": "https://taylorswift.fandom.com/wiki/Danny_DeVito",
+      "source": "Taylor Swift Wiki | Fandom",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDxBiu0RkFjIXUCSli5fUnoRQQ-iOGA2VOmNP8jEt3BinesB1PiBZc&usqp=CAE&s",
+      "title": "Danny DeVito"
+    }
+  ],
+  "search_parameters": {
+    "engine": "google_reverse_image",
+    "image_url": "https://i.imgur.com/HBrB8p0.png"
+  }
+}

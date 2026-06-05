@@ -1,0 +1,45 @@
+{
+  "answer": null,
+  "follow_up_questions": null,
+  "images": [],
+  "query": "rust async programming",
+  "request_id": "04cc709d-7c18-4f23-801e-a71a78eb8a1e",
+  "response_time": 0.87,
+  "results": [
+    {
+      "content": "This book is a guide to asynchronous programming in Rust. It is designed to help you take your first steps and to discover more about advanced topics.",
+      "raw_content": null,
+      "score": 0.9999584,
+      "title": "Introduction - Asynchronous Programming in Rust - GitHub Pages",
+      "url": "https://rust-lang.github.io/async-book"
+    },
+    {
+      "content": "This book aims to be a thorough guide to asynchronous programming in Rust, from beginner to advanced.",
+      "raw_content": null,
+      "score": 0.9999567,
+      "title": "rust-lang/async-book: Asynchronous Programming in Rust - GitHub",
+      "url": "https://github.com/rust-lang/async-book"
+    },
+    {
+      "content": "The Rust standard crate includes support for defining async functions. Rust async functions return a \"Future\" type, instead of a direct",
+      "raw_content": null,
+      "score": 0.9998191,
+      "title": "Intro to Rust Async Function Execution With Smol Rust Programming ...",
+      "url": "https://www.youtube.com/watch?v=NSgyNb0egm4"
+    },
+    {
+      "content": "This series is an introduction to futures, tasks, and async IO in Rust. Our goal will be to get a good look at the machinery, so that async code",
+      "raw_content": null,
+      "score": 0.999795,
+      "title": "Async Rust in Three Parts - Jack O'Connor",
+      "url": "https://jacko.io/async_intro.html"
+    },
+    {
+      "content": "This article aims to share insights and strategies for effectively approaching async programming in Rust, drawing from real-world experience and the latest",
+      "raw_content": null,
+      "score": 0.99979335,
+      "title": "Practical Guide to Async Rust and Tokio | by Oleg Kubrakov - Medium",
+      "url": "https://medium.com/@OlegKubrakov/practical-guide-to-async-rust-and-tokio-99e818c11965"
+    }
+  ]
+}

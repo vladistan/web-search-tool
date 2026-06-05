@@ -1,0 +1,176 @@
+{
+  "organic_results": [
+    {
+      "inline_links": {
+        "cited_by": {
+          "total": 248
+        }
+      },
+      "link": "https://istc-cc.cmu.edu/publications/papers/2013/p517-yuan.pdf",
+      "publication_info": {
+        "authors": [
+          {
+            "name": "P Yuan"
+          },
+          {
+            "name": "P Liu"
+          },
+          {
+            "name": "B Wu"
+          },
+          {
+            "name": "H Jin"
+          },
+          {
+            "name": "W Zhang"
+          }
+        ],
+        "summary": "P Yuan, P Liu, B Wu, H Jin, W Zhang\u2026 - Proceedings of the VLDB \u2026, 2013 - istc-cc.cmu.edu"
+      },
+      "resources": [
+        {
+          "file_format": "PDF",
+          "link": "https://istc-cc.cmu.edu/publications/papers/2013/p517-yuan.pdf"
+        }
+      ],
+      "snippet": "\u2026 column-level compression scheme for storing the triple matrix is more effective than the row-level, \u2026 TripleBit is both space efficient and query efficient with three salient features. First, the \u2026",
+      "title": "TripleBit: a fast and compact system for large scale RDF data"
+    },
+    {
+      "inline_links": {
+        "cited_by": {
+          "total": 20
+        }
+      },
+      "link": "https://link.springer.com/article/10.1007/s11227-016-1670-6",
+      "publication_info": {
+        "authors": [
+          {
+            "name": "JH Um"
+          },
+          {
+            "name": "S Lee"
+          },
+          {
+            "name": "TH Kim"
+          },
+          {
+            "name": "CH Jeong"
+          },
+          {
+            "name": "SK Song"
+          }
+        ],
+        "summary": "JH Um, S Lee, TH Kim, CH Jeong, SK Song\u2026 - The Journal of \u2026, 2016 - Springer"
+      },
+      "snippet": "\u2026 To manage storage space efficiently, we compress triples by \u2026 a RDF storage scheme that can search for triples efficiently by \u2026 searching triples, the proposed triple store indexes all triple \u2026",
+      "title": "Distributed RDF store for efficient searching billions of triples based on Hadoop"
+    },
+    {
+      "inline_links": {
+        "cited_by": {
+          "total": 16
+        }
+      },
+      "link": "https://ieeexplore.ieee.org/abstract/document/7823799/",
+      "publication_info": {
+        "authors": [
+          {
+            "name": "C Hu"
+          },
+          {
+            "name": "X Wang"
+          },
+          {
+            "name": "R Yang"
+          },
+          {
+            "name": "T Wo"
+          }
+        ],
+        "summary": "C Hu, X Wang, R Yang, T Wo - 2016 IEEE 22nd International \u2026, 2016 - ieeexplore.ieee.org"
+      },
+      "resources": [
+        {
+          "file_format": "PDF",
+          "link": "https://eprints.whiterose.ac.uk/id/eprint/172704/1/icpads2016.pdf"
+        }
+      ],
+      "snippet": "\u2026 32 \u2212 1 hash space, we compute the hash value of the node IP, which determines the \u2026 Before storing triples in memory, we will estimate if the triples is existed and append the non-\u2026",
+      "title": "ScalaRDF: a distributed, elastic and scalable in-memory RDF triple store"
+    },
+    {
+      "inline_links": {
+        "cited_by": {
+          "total": 38
+        }
+      },
+      "link": "https://dl.acm.org/doi/abs/10.1145/1367497.1367652",
+      "publication_info": {
+        "authors": [
+          {
+            "name": "Y Yan"
+          },
+          {
+            "name": "C Wang"
+          },
+          {
+            "name": "A Zhou"
+          },
+          {
+            "name": "W Qian"
+          },
+          {
+            "name": "L Ma"
+          }
+        ],
+        "summary": "Y Yan, C Wang, A Zhou, W Qian, L Ma\u2026 - Proceedings of the 17th \u2026, 2008 - dl.acm.org"
+      },
+      "resources": [
+        {
+          "file_format": "PDF",
+          "link": "https://dl.acm.org/doi/pdf/10.1145/1367497.1367652"
+        }
+      ],
+      "snippet": "\u2026 for general-purposed triple stores by considering graph feature of RDF data. An intuitive \u2026 ), we issue it over the RDF data in Figure 1(c). Suppose that the triples stored in the table are not \u2026",
+      "title": "Efficiently querying rdf data in triple stores"
+    },
+    {
+      "inline_links": {
+        "cited_by": {
+          "total": 49
+        }
+      },
+      "link": "https://ieeexplore.ieee.org/abstract/document/4812516/",
+      "publication_info": {
+        "authors": [
+          {
+            "name": "Y Yan"
+          },
+          {
+            "name": "C Wang"
+          },
+          {
+            "name": "A Zhou"
+          },
+          {
+            "name": "W Qian"
+          }
+        ],
+        "summary": "Y Yan, C Wang, A Zhou, W Qian\u2026 - 2009 IEEE 25th \u2026, 2009 - ieeexplore.ieee.org"
+      },
+      "resources": [
+        {
+          "file_format": "PDF",
+          "link": "https://www.researchgate.net/profile/Weining_Qian/publication/220966810_Efficient_Indices_Using_Graph_Partitioning_in_RDF_Triple_Stores/links/00b4951514a7e87ff2000000.pdf"
+        }
+      ],
+      "snippet": "\u2026 a novel triple indexing scheme to help RDF query engine fast \u2026 , those RDF stores included a triple table where a RDF triple \u2026 space, the URIs and literals of the triples might not be stored \u2026",
+      "title": "Efficient indices using graph partitioning in RDF triple stores"
+    }
+  ],
+  "search_parameters": {
+    "engine": "google_scholar",
+    "q": "space efficient storage of RDF triples"
+  }
+}

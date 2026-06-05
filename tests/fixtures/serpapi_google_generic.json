@@ -1,0 +1,42 @@
+{
+  "search_metadata": {
+    "id": "synthetic-000000000000",
+    "status": "Success",
+    "engine_url": "https://serpapi.com/search"
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "python typer cli",
+    "num": 3
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Typer, build great CLIs. Easy to code. Based on Python type hints.",
+      "link": "https://typer.tiangolo.com/",
+      "snippet": "Typer is a library for building CLI applications that users will love using and developers will love creating. Based on Python type hints."
+    },
+    {
+      "position": 2,
+      "title": "tiangolo/typer: Typer, build great CLIs - GitHub",
+      "link": "https://github.com/fastapi/typer",
+      "snippet": "Typer, build great CLIs. Easy to code. Based on Python type hints. Star us on GitHub."
+    },
+    {
+      "position": 3,
+      "title": "Building a CLI with Typer - Real Python",
+      "link": "https://realpython.com/python-typer-cli/",
+      "snippet": "In this tutorial you'll build a command-line application with Typer and learn how to add arguments, options, and subcommands."
+    }
+  ],
+  "answer_box": {
+    "type": "organic_result",
+    "title": "Typer",
+    "answer": "Typer is a library for building CLI applications based on Python type hints."
+  },
+  "knowledge_graph": {
+    "title": "Typer",
+    "type": "Python library",
+    "description": "Typer is a library for building command-line interface applications."
+  }
+}

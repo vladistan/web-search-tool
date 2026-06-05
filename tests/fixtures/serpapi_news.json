@@ -1,0 +1,58 @@
+{
+  "news_results": [
+    {
+      "date": "04/13/2026, 04:46 PM, +0000 UTC",
+      "iso_date": "2026-04-13T16:46:20Z",
+      "link": "https://www.developer-tech.com/news/rust-adoption-stalls-memory-safe-programming-trends/",
+      "source": {
+        "name": "Developer Tech News"
+      },
+      "thumbnail": "https://www.developer-tech.com/wp-content/uploads/2026/04/rust-memory-safe-programming-language-adoption-software-engineering-open-source-cyber-security-tiobe-index-2025-linux-kernel.jpg",
+      "title": "Rust adoption stalls amid shift in memory-safe programming trends"
+    },
+    {
+      "date": "05/20/2026, 07:00 AM, +0000 UTC",
+      "iso_date": "2026-05-20T07:00:00Z",
+      "link": "https://www.infoworld.com/article/4173158/first-look-mojo-1-0-mixes-python-and-rust.html",
+      "source": {
+        "name": "InfoWorld"
+      },
+      "thumbnail": "https://www.infoworld.com/wp-content/uploads/2026/05/4173158-0-08892800-1779286406-shutterstock_1082977484-100937321-orig.jpg?quality=50&strip=all",
+      "title": "First look: Mojo 1.0 mixes Python and Rust"
+    },
+    {
+      "date": "01/28/2026, 08:00 AM, +0000 UTC",
+      "iso_date": "2026-01-28T08:00:00Z",
+      "link": "https://www.reversinglabs.com/blog/ai-coding-rust",
+      "source": {
+        "name": "ReversingLabs"
+      },
+      "thumbnail": "https://www.reversinglabs.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fai-rust-new-life-1400x732.jpg&w=3840&q=75",
+      "title": "How AI coding is breathing new life into Rust"
+    },
+    {
+      "date": "12/08/2025, 08:00 AM, +0000 UTC",
+      "iso_date": "2025-12-08T08:00:00Z",
+      "link": "https://www.techtarget.com/searchapparchitecture/tip/Why-is-Rust-a-critical-programming-language",
+      "source": {
+        "name": "TechTarget"
+      },
+      "thumbnail": "https://www.techtarget.com/rms/onlineimages/code_g684641103_searchsitetablet_520X173.jpg",
+      "title": "Why is Rust a critical programming language in 2026?"
+    },
+    {
+      "date": "06/02/2026, 10:30 AM, +0000 UTC",
+      "iso_date": "2026-06-02T10:30:00Z",
+      "link": "https://www.phoronix.com/news/Mir-2.27-Released",
+      "source": {
+        "name": "Phoronix"
+      },
+      "thumbnail": "https://www.phoronix.net/image.php?id=2026&image=mir",
+      "title": "Mir 2.27 Released With More Wayland Rust Code"
+    }
+  ],
+  "search_parameters": {
+    "engine": "google_news",
+    "q": "rust programming language"
+  }
+}

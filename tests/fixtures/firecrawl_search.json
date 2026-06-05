@@ -1,0 +1,27 @@
+[
+  {
+    "description": "This book is a guide to asynchronous programming in Rust. It is designed to help you take your first steps and to discover more about advanced topics.",
+    "title": "Introduction - Asynchronous Programming in Rust",
+    "url": "https://rust-lang.github.io/async-book/"
+  },
+  {
+    "description": "Running async code in Rust usually happens concurrently. Depending on the hardware, the operating system, and the async runtime we are using (more on async ...",
+    "title": "Async, Await, Futures, and Streams",
+    "url": "https://doc.rust-lang.org/book/ch17-00-async-await.html"
+  },
+  {
+    "description": "I've read recently that using async Rust is much harder than Go (gorountines) or just threads. I wonder why?\n\nAs an example, let's say we need to run ...",
+    "title": "Why is async code in Rust considered especially hard ...",
+    "url": "https://www.reddit.com/r/rust/comments/16kzqpi/why_is_async_code_in_rust_considered_especially/"
+  },
+  {
+    "description": "In the first article, we will focus on the current state of async Rust runtimes, their design choices, and their implications on the broader Rust async ...",
+    "title": "The State of Async Rust: Runtimes",
+    "url": "https://corrode.dev/blog/async/"
+  },
+  {
+    "description": "This book aims to be a thorough guide to asynchronous programming in Rust, from beginner to advanced.",
+    "title": "rust-lang/async-book: Asynchronous Programming in Rust",
+    "url": "https://github.com/rust-lang/async-book"
+  }
+]
