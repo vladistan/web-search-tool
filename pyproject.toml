@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "web-search-tool"
-version = "0.1.1"
+version = "0.1.2"
 description = "Unified Typer CLI over Tavily, Firecrawl, and SerpAPI web-search/content SDKs"
 readme = "README.md"
 license = {text = "MIT"}

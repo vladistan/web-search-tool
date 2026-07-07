@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 — 2026-07-07
+
+- Packaging: corrected source-distribution contents and restored full package
+  metadata (classifiers, keywords, project URLs). No functional code changes;
+  supersedes 0.1.1.
+
 ## 0.1.1 — 2026-07-07
 
 - Security: redact provider API keys from CLI error output. Provider SDK
