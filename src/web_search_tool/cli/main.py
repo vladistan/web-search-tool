@@ -28,6 +28,7 @@ from web_search_tool.cli.output import (
 from web_search_tool.core.errors import WebSearchError
 from web_search_tool.core.monitoring import (
     invocation_transaction,
+    sanitize_error,
     setup_logging,
     setup_sentry,
 )
@@ -129,12 +130,12 @@ def run() -> None:
     try:
         app()
     except WebSearchError as e:
-        typer.echo(f"Error: {e.message}", err=True)
+        typer.echo(f"Error: {sanitize_error(e.message)}", err=True)
         raise SystemExit(e.exit_code) from None
     except SystemExit:
         raise
     except KeyboardInterrupt:
         raise SystemExit(130) from None
     except Exception as e:  # noqa: BLE001 (last-resort guard for the CLI boundary)
-        typer.echo(f"Error: {e}", err=True)
+        typer.echo(f"Error: {sanitize_error(str(e))}", err=True)
         raise SystemExit(1) from None

@@ -6,6 +6,7 @@ import web_search_tool.core.monitoring as monitoring
 from web_search_tool.core.monitoring import (
     get_logger,
     redact_secrets,
+    sanitize_error,
     sentry_enabled,
     setup_logging,
     setup_sentry,
@@ -114,6 +115,34 @@ def test_capture_exception_and_flush_are_noops_when_disabled():
     # Disabled: neither touches the SDK; capture returns None, flush returns None.
     assert monitoring.capture_exception(ValueError("x")) is None
     assert monitoring.flush() is None
+
+
+def test_sanitize_error_redacts_env_key(monkeypatch):
+    # A key surfaced in a raw exception string (e.g. a request URL) must be masked.
+    monkeypatch.setenv("SERPAPI_API_KEY", "env-secret-value")
+    msg = "401 for url: https://serpapi.com/search?api_key=env-secret-value"
+    out = sanitize_error(msg)
+    assert "env-secret-value" not in out
+    assert "REDACTED" in out
+
+
+def test_sanitize_error_redacts_config_only_key(monkeypatch, tmp_path):
+    # A key set ONLY in the TOML [keys] table (never exported to env) must still
+    # be redacted on the error path.
+    for var in ("TAVILY_API_KEY", "FIRECRAWL_API_KEY", "SERPAPI_API_KEY"):
+        monkeypatch.delenv(var, raising=False)
+    config = tmp_path / "config.toml"
+    config.write_text('[keys]\nserpapi_api_key = "toml-only-secret"\n')  # pragma: allowlist secret
+    monkeypatch.setenv("WEB_SEARCH_TOOL_CONFIG", str(config))
+    out = sanitize_error("request failed with api_key=toml-only-secret")
+    assert "toml-only-secret" not in out
+    assert "REDACTED" in out
+
+
+def test_sanitize_error_ignores_skip_sentinel(monkeypatch):
+    # "SKIP" is a sentinel, not a secret; a normal message must pass untouched.
+    monkeypatch.setenv("SERPAPI_API_KEY", "SKIP")
+    assert sanitize_error("provider set to SKIP") == "provider set to SKIP"
 
 
 def test_span_redacts_secret_values_as_defense_in_depth(monkeypatch):

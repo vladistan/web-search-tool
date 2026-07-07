@@ -63,6 +63,49 @@ def _redact(value: str, secrets: list[str]) -> str:
     return value
 
 
+def _config_secrets() -> list[str]:
+    """Collect provider key values resolved from config (covers TOML-only keys).
+
+    Building settings applies the full precedence chain, so a key present only in
+    the ``[keys]`` table — never exported to the environment — is captured too.
+    Redaction must never itself raise or leak config internals, so any failure to
+    load settings is swallowed and yields no secrets (env redaction still applies).
+    """
+    from web_search_tool.core.config import (  # noqa: PLC0415 (deferred: avoids import cycle, only needed on the error path)
+        SKIP,
+        WebSearchSettings,
+    )
+
+    try:
+        settings = WebSearchSettings()
+    except Exception:  # noqa: BLE001 (redaction is a safety wrapper: fall back to env-only, never crash the error handler)
+        return []
+    return [
+        value
+        for value in (
+            settings.tavily_api_key,
+            settings.firecrawl_api_key,
+            settings.serpapi_api_key,
+        )
+        if value and value != SKIP
+    ]
+
+
+def sanitize_error(message: str) -> str:
+    """Redact every configured provider key value from a user-facing ``message``.
+
+    Covers keys from both the environment and the TOML config file, so a secret
+    that surfaces in a raw exception string (e.g. a request URL carrying
+    ``?api_key=...``) is masked before it reaches the console. Secrets are sorted
+    longest-first so an embedded key is replaced before any value it is a
+    substring of.
+    """
+    secrets = sorted(
+        set(_current_secrets()) | set(_config_secrets()), key=len, reverse=True
+    )
+    return _redact(message, secrets)
+
+
 def redact_secrets(_logger: Any, _method: str, event_dict: EventDict) -> EventDict:
     """structlog processor that masks API key values anywhere in the event."""
     secrets = _current_secrets()

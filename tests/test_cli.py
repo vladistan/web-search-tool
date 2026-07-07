@@ -6,6 +6,7 @@ import pytest
 
 from web_search_tool.__about__ import __version__
 from web_search_tool.cli.main import run
+from web_search_tool.core.errors import ProviderError
 from web_search_tool.core.exit_codes import ExitCode
 
 
@@ -34,6 +35,42 @@ def test_run_maps_credential_error_to_config_exit(monkeypatch):
     with pytest.raises(SystemExit) as exc:
         run()
     assert exc.value.code == ExitCode.CONFIG_ERROR
+
+
+def test_error_messages_never_leak_key_known_error(monkeypatch, capsys):
+    # A provider key embedded in a WebSearchError message (e.g. an SDK exception
+    # carrying the request URL) must be redacted before reaching stderr.
+    monkeypatch.setenv("SERPAPI_API_KEY", "leaky-serp-key")
+
+    def boom():
+        raise ProviderError(
+            "SerpAPI request failed: 401 for url: "
+            "https://serpapi.com/search?q=test&api_key=leaky-serp-key"
+        )
+
+    monkeypatch.setattr("web_search_tool.cli.main.app", boom)
+    with pytest.raises(SystemExit) as exc:
+        run()
+    assert exc.value.code == ExitCode.NETWORK_ERROR
+    captured = capsys.readouterr()
+    assert "leaky-serp-key" not in captured.err
+    assert "REDACTED" in captured.err
+
+
+def test_error_messages_never_leak_key_unexpected_error(monkeypatch, capsys):
+    # The last-resort catch-all must redact too: a raw exception string can embed
+    # a key (e.g. an Authorization header echoed in a traceback message).
+    monkeypatch.setenv("TAVILY_API_KEY", "leaky-tavily-key")
+
+    def boom():
+        raise RuntimeError("connection reset; sent Authorization: Bearer leaky-tavily-key")
+
+    monkeypatch.setattr("web_search_tool.cli.main.app", boom)
+    with pytest.raises(SystemExit) as exc:
+        run()
+    assert exc.value.code == 1
+    captured = capsys.readouterr()
+    assert "leaky-tavily-key" not in captured.err
 
 
 def test_callback_passes_resolved_sentry_config_to_setup(cli_runner, monkeypatch):
